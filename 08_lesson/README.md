@@ -1,5 +1,6 @@
 # Автотесты для API Yougile
 
+<<<<<<< Updated upstream
 ## Настройка окружения
 
 1. Установите зависимости:
@@ -16,6 +17,9 @@ cp .env.example .env
 ```
 YOUGILE_API_TOKEN=your_token_here
 ```
+=======
+
+>>>>>>> Stashed changes
 
 ## Запуск тестов
 
